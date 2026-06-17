@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <!-- Admin List View -->
+        <record id="admin_list_view" model="ir.ui.view">
+            <field name="name">skill.swap.admin.list</field>
+            <field name="model">skill.swap.admin</field>
+            <field name="arch" type="xml">
+                <list string="Admins">
+                    <field name="name"/>
+                    <field name="email"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Admin Form View -->
+        <record id="admin_form_view" model="ir.ui.view">
+            <field name="name">skill.swap.admin.form</field>
+            <field name="model">skill.swap.admin</field>
+            <field name="arch" type="xml">
+                <form string="Admin">
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="email"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Window Action -->
+        <record id="admin_action" model="ir.actions.act_window">
+            <field name="name">Admins</field>
+            <field name="res_model">skill.swap.admin</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Menu Item -->
+        <menuitem
+            id="admin_menu"
+            name="Admins"
+            action="admin_action"
+            sequence="2"
+        />
+
+    </data>
+</odoo>

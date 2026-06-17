@@ -1,0 +1,9 @@
+<odoo>
+    <record id="group_skill_user" model="res.groups">
+        <field name="name">Skill User</field>
+    </record>
+
+    <record id="group_skill_admin" model="res.groups">
+        <field name="name">Skill Admin</field>
+    </record>
+</odoo>

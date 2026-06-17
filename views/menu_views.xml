@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <menuitem
+            id="skill_swap_root"
+            name="Skill Swap"
+            sequence="1"
+        />
+
+        <menuitem
+            id="skill_profile_menu"
+            name="Profiles"
+            parent="skill_swap_root"
+            action="skill_profile_action"
+            sequence="1"
+        />
+
+        <menuitem
+            id="skill_category_menu"
+            name="Skill Categories"
+            parent="skill_swap_root"
+            action="skill_category_action"
+            sequence="2"
+        />
+
+        <menuitem
+            id="feedback_menu"
+            name="Feedback"
+            parent="skill_swap_root"
+            action="feedback_action"
+            sequence="3"
+        />
+
+        <menuitem
+            id="admin_menu"
+            name="Admins"
+            parent="skill_swap_root"
+            action="admin_action"
+            sequence="4"
+        />
+
+    </data>
+</odoo>

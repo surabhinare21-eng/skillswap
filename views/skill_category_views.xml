@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <record id="skill_category_list_view" model="ir.ui.view">
+            <field name="name">skill.category.list</field>
+            <field name="model">skill.category</field>
+            <field name="arch" type="xml">
+                <list string="Skill Categories">
+                    <field name="name"/>
+                    <field name="description"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="skill_category_form_view" model="ir.ui.view">
+            <field name="name">skill.category.form</field>
+            <field name="model">skill.category</field>
+            <field name="arch" type="xml">
+                <form string="Skill Category">
+                    <sheet>
+
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name"/>
+                            </h1>
+                        </div>
+
+                        <group>
+                            <field name="description"/>
+                        </group>
+
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="skill_category_search_view" model="ir.ui.view">
+            <field name="name">skill.category.search</field>
+            <field name="model">skill.category</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="name"/>
+                    <field name="description"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="skill_category_action" model="ir.actions.act_window">
+            <field name="name">Skill Categories</field>
+            <field name="res_model">skill.category</field>
+            <field name="view_mode">list,form</field>
+            <field name="search_view_id" ref="skill_category_search_view"/>
+        </record>
+
+    </data>
+</odoo>

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_skill_swap_profile,skill.swap.profile,model_skill_swap_profile,base.group_user,1,1,1,1
+access_skill_swap_request,skill.swap.request,model_skill_swap_request,base.group_user,1,1,1,1
+access_skill_swap_feedback,skill.swap.feedback,model_skill_swap_feedback,base.group_user,1,1,1,1
+access_skill_category,skill.category,model_skill_category,base.group_user,1,1,1,1
+
+
