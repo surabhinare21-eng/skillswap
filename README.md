@@ -20,12 +20,6 @@ The platform promotes collaborative learning by allowing individuals to trade kn
 - View pending and completed swaps
 - Rate and provide feedback after a swap
 
-### Admin Features
-- Moderate inappropriate skill descriptions
-- Ban users violating policies
-- Monitor swap requests and platform activity
-- Send platform-wide announcements
-- Generate activity and feedback reports
 
 ---
 
